@@ -22,8 +22,7 @@ h1,h2,h3,p { margin:0 }
 .mast { border-bottom:1px solid var(--rule) }
 .bar,.bar nav,.tools,.brand,.foot,.foot a,.control,.control nav { display:flex; align-items:center }
 .bar { height:80px; gap:36px }
-.brand { margin-right:auto; font:bold 32px Georgia,serif; letter-spacing:-1.3px; gap:10px }
-.wave { width:37px; height:37px; color:var(--blue) }
+.brand { margin-right:auto; font:400 24px "Open Sans","PingFang SC","Hiragino Sans GB","Microsoft Yahei",sans-serif }
 .bar nav { gap:38px; font-size:15px; font-weight:500 }
 .bar nav [aria-current] { position:relative; font-weight:650 }
 .bar nav [aria-current]:after { content:""; position:absolute; inset:auto 20% -10px; border-bottom:3px solid var(--sun); border-radius:50% }
@@ -119,8 +118,6 @@ input:focus-visible { outline:0 }
 }
 @media(max-width:680px){
  .bar { height:65px; gap:14px }
- .brand { font-size:24px; gap:4px }
- .wave { width:26px }
  .bar nav { font-size:14px; gap:16px }
  .tools { padding:0; gap:8px; border:0 }
  .tools svg { width:18px }
@@ -145,7 +142,7 @@ input:focus-visible { outline:0 }
  .entry { gap:16px }
 }
 @media(max-width:380px){
- .wave,.foot svg { display:none }
+ .foot svg { display:none }
  .bar nav { gap:10px }
  .bar,.tools { gap:6px }
  .control a { padding:4px 7px }

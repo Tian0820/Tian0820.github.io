@@ -1,7 +1,6 @@
 import {site, escape as e, tagPath, catPath, categories, tags, posts} from './content.mjs'
 
 const icons = {
- wave:'<circle cx="14" cy="7" r="4" fill="#ff7238" stroke="none"/><path d="M1 13q3-3 6 0t6 0t6 0q2 2 4 0M1 18q3-3 6 0t6 0t6 0q2 2 4 0"/>',
  search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
  moon:'<path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/>',
  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/>',
@@ -30,14 +29,14 @@ export function layout(url,title,body,active='',desc=intro) {
 <meta property="og:image" content="${site}/images/sea.jpeg">
 <meta property="og:type" content="${active?'website':'article'}">
 <link rel="alternate" type="application/rss+xml" title="Tian" href="/feed.xml">
-<link rel="icon" href="/favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=1.1">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('tian-theme')||'light'}catch{}</script>
 <link rel="stylesheet" href="/css/blog.css">
 <script defer src="/js/blog.js"></script>
 </head>
 <body id="top">
 <header class="mast"><div class="wrap bar">
-<a class="brand" href="/">${icon('wave')}Tian</a>
+<a class="brand" href="/">Tian</a>
 <nav>${Object.entries(nav).map(([href,text])=>`<a href="${href}"${active===href?' aria-current="page"':''}>${text}</a>`).join('')}</nav>
 <div class="tools"><button id="search" aria-label="搜索文章" title="搜索文章 ( / )">${icon('search')}</button>
 <button id="theme" aria-label="切换深浅主题">${icon('moon')}${icon('sun')}</button></div>
