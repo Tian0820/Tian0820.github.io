@@ -1,0 +1,13 @@
+{
+  "name": "tian-blog",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "new": "node _blog/new.mjs",
+    "build": "node _blog/build.mjs",
+    "check": "node _blog/build.mjs --check",
+    "preview": "node _blog/preview.mjs"
+  },
+  "dependencies": { "marked": "16.4.2" }
+}

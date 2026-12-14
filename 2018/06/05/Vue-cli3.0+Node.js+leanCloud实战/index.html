@@ -1,281 +1,86 @@
-<!DOCTYPE html>
-<html lang="">
-  <head>
-    
-<meta charset="UTF-8"/>
-<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1">
-
-
-<meta http-equiv="Cache-Control" content="no-transform" />
-<meta http-equiv="Cache-Control" content="no-siteapp" />
-
-
-
-  <meta name="description" content="这张生日贺卡是真实存在的吗？"/>
-
-
-
-
-  <meta name="keywords" content="Vue.js,Node.js,TypeScript,leanCloud," />
-
-
-
-
-
-  <link rel="alternate" href="/default" title="Tian">
-
-
-
-
-  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=1.1" />
-
-
-
-<link rel="canonical" href="http://yoursite.com/2018/06/05/Vue-cli3.0+Node.js+leanCloud实战/"/>
-
-
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完） · Tian</title>
 <meta name="description" content="这张生日贺卡是真实存在的吗？">
-<meta name="keywords" content="Vue.js,Node.js,TypeScript,leanCloud">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完）">
-<meta property="og:url" content="http://yoursite.com/2018/06/05/Vue-cli3.0+Node.js+leanCloud实战/index.html">
-<meta property="og:site_name" content="Tian">
+<link rel="canonical" href="https://tian0820.github.io/2018/06/05/Vue-cli3.0+Node.js+leanCloud实战/">
+<meta property="og:title" content="Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完） · Tian">
 <meta property="og:description" content="这张生日贺卡是真实存在的吗？">
-<meta property="og:locale" content="default">
-<meta property="og:updated_time" content="2018-06-14T02:51:37.246Z">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完）">
-<meta name="twitter:description" content="这张生日贺卡是真实存在的吗？">
-
-
-<link rel="stylesheet" type="text/css" href="/css/style.css?v=1.1" />
-<link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet'>
-
-
-
-
-
-<script type="text/javascript">
-  var themeConfig = {
-    fancybox: {
-      enable: false
-    },
-  };
-</script>
-
-
-
-
-  
-
-
-
-    <title> Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完） - Tian </title>
-  </head>
-
-  <body>
-    <div id="page">
-      <header id="masthead"><div class="site-header-inner">
-    <h1 class="site-title">
-        <a href="/." class="logo">Tian</a>
-    </h1>
-
-    <nav id="nav-top">
-        
-            <ul id="menu-top" class="nav-top-items">
-                
-                    <li class="menu-item">
-                        <a href="/archives">
-                            
-                            
-                                Archives
-                            
-                        </a>
-                    </li>
-                
-                    <li class="menu-item">
-                        <a href="/photo">
-                            
-                            
-                                Photo
-                            
-                        </a>
-                    </li>
-                
-                    <li class="menu-item">
-                        <a href="/about">
-                            
-                            
-                                About
-                            
-                        </a>
-                    </li>
-                
-            </ul>
-        
-  </nav>
-</div>
-
-      </header>
-      <div id="content">
-        
-    <div id="primary">
-        
-  <article class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        
-          Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完）
-        
-      </h1>
-
-      <time class="post-time">
-          Jun 05 2018
-      </time>
-    </header>
-
-
-
-    
-            <div class="post-content">
-            <h1 id="Vue-cli-3-0-脚手架"><a href="#Vue-cli-3-0-脚手架" class="headerlink" title="Vue-cli 3.0 脚手架"></a>Vue-cli 3.0 脚手架</h1><h2 id="初始化模版"><a href="#初始化模版" class="headerlink" title="初始化模版"></a>初始化模版</h2><p><code>vue create my-project</code><br>进入选项：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">? Please pick a preset:</span><br><span class="line">&gt; default (babel, eslint)</span><br><span class="line">&gt; Manually select features</span><br></pre></td></tr></table></figure></p>
-<h4 id="default路线："><a href="#default路线：" class="headerlink" title="default路线："></a>default路线：</h4><p>选择default：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">Pick the package manager to use when installing dependencies: </span><br><span class="line">&gt; Use Yarn</span><br><span class="line">  Use NPM</span><br></pre></td></tr></table></figure></p>
-<p>选择NPM：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">Vue CLI v3.0.0-alpha.5</span><br><span class="line">✨  Creating project in E:\git\note\my-project. </span><br><span class="line">�  Initializing git repository... </span><br><span class="line">⚙  Installing CLI plugins. This might take a while...</span><br></pre></td></tr></table></figure></p>
-<h4 id="手动路线："><a href="#手动路线：" class="headerlink" title="手动路线："></a>手动路线：</h4><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">? Check the features needed for your project: (Press &lt;space&gt; to select, &lt;a&gt; to toggle all, &lt;i&gt; to invert selection)</span><br><span class="line">&gt;( ) TypeScript</span><br><span class="line"> ( ) Progressive Web App (PWA) Support</span><br><span class="line"> ( ) Router</span><br><span class="line"> ( ) Vuex</span><br><span class="line"> ( ) CSS Pre-processors</span><br><span class="line"> ( ) Linter / Formatter</span><br><span class="line"> ( ) Unit Testing</span><br><span class="line"> ( ) E2E Testing</span><br></pre></td></tr></table></figure>
+<meta property="og:url" content="https://tian0820.github.io/2018/06/05/Vue-cli3.0+Node.js+leanCloud实战/">
+<meta property="og:image" content="https://tian0820.github.io/images/sea.jpeg">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/rss+xml" title="Tian" href="/feed.xml">
+<link rel="icon" href="/favicon.ico">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('tian-theme')||'light'}catch{}</script>
+<link rel="stylesheet" href="/css/blog.css">
+<script defer src="/js/blog.js"></script>
+</head>
+<body id="top">
+<header class="mast"><div class="wrap bar">
+<a class="brand" href="/"><svg class="wave" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="14" cy="7" r="4" fill="#ff7238" stroke="none"/><path d="M1 13q3-3 6 0t6 0t6 0q2 2 4 0M1 18q3-3 6 0t6 0t6 0q2 2 4 0"/></svg>Tian</a>
+<nav><a href="/">首页</a><a href="/archives/">归档</a><a href="/photo/">相册</a><a href="/about/">关于</a></nav>
+<div class="tools"><button id="search" aria-label="搜索文章" title="搜索文章 ( / )"><svg class="search" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg></button>
+<button id="theme" aria-label="切换深浅主题"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg></button></div>
+</div></header>
+<main class="wrap"><div class="progress"></div><div class="reader with-toc"><article>
+  <header class="headline"><a class="back" href="/">← 全部文章</a><h1>Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完）</h1>
+  <div class="meta"><time datetime="2018-06-05">2018-06-05</time> · <a href="/categories/前端/">前端</a> · 约 3 分钟阅读</div></header>
+  <div class="prose"><h2 id="Vue-cli-3-0-脚手架" class="level-1">Vue-cli 3.0 脚手架</h2>
+<h2 id="初始化模版" class="level-2">初始化模版</h2>
+<p><code>vue create my-project</code><br>进入选项：</p>
+<pre><code>? Please pick a preset:
+&gt; default (babel, eslint)
+&gt; Manually select features
+</code></pre>
+<h2 id="default路线：" class="level-4">default路线：</h2>
+<p>选择default：</p>
+<pre><code>Pick the package manager to use when installing dependencies:
+&gt; Use Yarn
+  Use NPM
+</code></pre>
+<p>选择NPM：</p>
+<pre><code>Vue CLI v3.0.0-alpha.5
+✨  Creating project in E:\git\note\my-project.
+�  Initializing git repository...
+⚙  Installing CLI plugins. This might take a while...
+</code></pre>
+<h2 id="手动路线：" class="level-4">手动路线：</h2>
+<pre><code>? Check the features needed for your project: (Press &lt;space&gt; to select, &lt;a&gt; to toggle all, &lt;i&gt; to invert selection)
+&gt;( ) TypeScript
+ ( ) Progressive Web App (PWA) Support
+ ( ) Router
+ ( ) Vuex
+ ( ) CSS Pre-processors
+ ( ) Linter / Formatter
+ ( ) Unit Testing
+ ( ) E2E Testing
+</code></pre>
 <p>在这些选项中可以直接安装 TypeScript 的依赖，比较方便</p>
-<p>完成之后可以看到项目整体结构：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line">│  package-lock.json</span><br><span class="line">│  package.json</span><br><span class="line">├─public</span><br><span class="line">│      favicon.ico</span><br><span class="line">│      index.html</span><br><span class="line">└─src</span><br><span class="line">    │  App.vue</span><br><span class="line">    │  main.js</span><br><span class="line">    ├─assets</span><br><span class="line">    │      logo.png</span><br><span class="line">    └─components</span><br><span class="line">            HelloWorld.vue</span><br></pre></td></tr></table></figure></p>
-<p>和 2.x 版本相比，少了许多配置文件。可以新建一个 vue.config.js 文件，在文件中进行相关配置。详情见<br><a href="https://github.com/vuejs/vue-cli/blob/dev/docs/config.md" target="_blank" rel="noopener">https://github.com/vuejs/vue-cli/blob/dev/docs/config.md</a></p>
-<h2 id="启动项目"><a href="#启动项目" class="headerlink" title="启动项目"></a>启动项目</h2><p>使用<code>npm run serve</code>命令即可启动项目</p>
-<h1 id="Vue-js-TypeScript"><a href="#Vue-js-TypeScript" class="headerlink" title="Vue.js + TypeScript"></a>Vue.js + TypeScript</h1>
-            </div>
-          
-
-    
-      <footer class="post-footer">
-		
-		<div class="post-tags">
-		  
-			<a href="/tags/Vue-js/">Vue.js</a>
-		  
-			<a href="/tags/Node-js/">Node.js</a>
-		  
-			<a href="/tags/TypeScript/">TypeScript</a>
-		  
-			<a href="/tags/leanCloud/">leanCloud</a>
-		  
-		</div>
-		
-
-        
-        
-  <nav class="post-nav">
-    
-      <a class="prev" href="/2018/06/12/生日贺卡客户端存储登录态的技术方案/">
-        <i class="iconfont icon-left"></i>
-        <span class="prev-text nav-default">生日贺卡客户端存储登录态的技术方案</span>
-        <span class="prev-text nav-mobile">Prev</span>
-      </a>
-    
-    
-      <a class="next" href="/2017/11/13/vue踩坑记录（不定期更新）/">
-        <span class="next-text nav-default">Vue.js 踩坑记录</span>
-        <span class="prev-text nav-mobile">Next</span>
-        <i class="iconfont icon-right"></i>
-      </a>
-    
-  </nav>
-
-        
-  <div class="comments" id="comments">
-    
-    <div style="text-align:center;">
-        <button class="btn" id="load-disqus" onclick="disqus.load();">加载 Disqus 评论</button>
-    </div>
-      <div id="disqus_thread">
-        <noscript>
-          Please enable JavaScript to view the
-          <a href="//disqus.com/?ref_noscript">comments powered by Disqus.</a>
-        </noscript>
-      </div>
-    
-  </div>
-
-
-      </footer>
-    
-  </article>
-
-    </div>
-
-      </div>
-
-      <footer id="colophon"><span class="copyright-year">
-    
-        &copy;
-    
-        2014 -
-    
-    2021
-    <span class="footer-author">Tian.</span>
-    <span class="power-by">
-        Powered by <a class="hexo-link" href="https://hexo.io/">Hexo</a> and <a class="theme-link" href="https://github.com/frostfan/hexo-theme-polarbear">Polar Bear</a>
-    </span>
-</span>
-
-      </footer>
-
-      <div class="back-to-top" id="back-to-top">
-        <i class="iconfont icon-up"></i>
-      </div>
-    </div>
-    
-
-<script type="text/javascript">
-  var disqus_shortname = 'tian0820';
-  var disqus_identifier = '2018/06/05/Vue-cli3.0+Node.js+leanCloud实战/';
-
-  var disqus_title = "Vue.js + TypeScript + Node.js + leanCloud 项目实战（未完）";
-
-
-  var disqus = {
-    load : function disqus(){
-        if(typeof DISQUS !== 'object') {
-          (function () {
-          var s = document.createElement('script'); s.async = true;
-          s.type = 'text/javascript';
-          s.src = '//' + disqus_shortname + '.disqus.com/embed.js';
-          (document.getElementsByTagName('HEAD')[0] || document.getElementsByTagName('BODY')[0]).appendChild(s);
-          }());
-          $('#load-disqus').remove(); ///加载后移除按钮
-        }
-    }
-  }
-
-  
-    var disqus_config = function () {
-        this.page.url = disqus_url;
-        this.page.identifier = disqus_identifier;
-        this.page.title = disqus_title;
-    };
-  
-
-</script>
-
-
-    
-
-
-
-
-  
-    <script type="text/javascript" src="/lib/jquery/jquery-3.1.1.min.js"></script>
-  
-
-  
-
-    <script type="text/javascript" src="/js/src/theme.js?v=1.1"></script>
-<script type="text/javascript" src="/js/src/bootstrap.js?v=1.1"></script>
-
-  <script src="/live2dw/lib/L2Dwidget.min.js?0c58a1486de42ac6cc1c59c7d98ae887"></script><script>L2Dwidget.init({"model":{"scale":1,"hHeadPos":0.5,"vHeadPos":0.618,"jsonPath":"/live2dw/assets/hijiki.model.json"},"display":{"superSample":2,"width":75,"height":150,"position":"right"},"mobile":{"show":false,"scale":0.25},"react":{"opacityDefault":0.7,"opacityOnHover":0.2},"pluginJsPath":"lib/","pluginModelPath":"assets/","pluginRootPath":"live2dw/"});</script></body>
-</html>
+<p>完成之后可以看到项目整体结构：</p>
+<pre><code>│  package-lock.json
+│  package.json
+├─public
+│      favicon.ico
+│      index.html
+└─src
+    │  App.vue
+    │  main.js
+    ├─assets
+    │      logo.png
+    └─components
+            HelloWorld.vue
+</code></pre>
+<p>和 2.x 版本相比，少了许多配置文件。可以新建一个 vue.config.js 文件，在文件中进行相关配置。详情见<br><a href="https://github.com/vuejs/vue-cli/blob/dev/docs/config.md">https://github.com/vuejs/vue-cli/blob/dev/docs/config.md</a></p>
+<h2 id="启动项目" class="level-2">启动项目</h2>
+<p>使用<code>npm run serve</code>命令即可启动项目</p>
+<h2 id="Vue-js-TypeScript" class="level-1">Vue.js + TypeScript</h2>
+</div>
+  <nav class="tags"><a href="/tags/Vue-js/"># Vue.js</a><a href="/tags/Node-js/"># Node.js</a><a href="/tags/TypeScript/"># TypeScript</a><a href="/tags/leanCloud/"># leanCloud</a></nav>
+  <nav class="adjacent"><a href="/2018/06/12/生日贺卡客户端存储登录态的技术方案/"><small>← 较新一篇</small>生日贺卡客户端存储登录态的技术方案</a><a href="/2017/11/13/vue踩坑记录（不定期更新）/"><small>较早一篇 →</small>Vue.js 踩坑记录</a></nav>
+  <section id="comments"><button id="load-disqus" data-id="2018/06/05/Vue-cli3.0+Node.js+leanCloud实战/">加载 Disqus 评论</button><div id="disqus_thread"></div></section>
+  </article><aside><details open><summary>文章目录</summary><nav><a class="" href="#Vue-cli-3-0-脚手架">Vue-cli 3.0 脚手架</a><a class="sub" href="#初始化模版">初始化模版</a><a class="sub" href="#default路线：">default路线：</a><a class="sub" href="#手动路线：">手动路线：</a><a class="sub" href="#启动项目">启动项目</a><a class="" href="#Vue-js-TypeScript">Vue.js + TypeScript</a></nav></details></aside></div></main>
+<footer class="wrap foot"><span>© 2014–2026 Tian</span><a href="https://github.com/Tian0820"><svg class="github" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path fill="currentColor" stroke="none" d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.58 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.45-.28-5.02-1.22-5.02-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.9 0 0 .92-.3 3.03 1.12a10.4 10.4 0 0 1 5.5 0c2.11-1.42 3.03-1.12 3.03-1.12.6 1.5.22 2.62.11 2.9.7.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.16-5.04 5.43.4.34.75 1.01.75 2.04v3c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub</a><a href="/feed.xml"><svg class="rss" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10"/><circle cx="5" cy="19" r="1.5" fill="currentColor"/></svg>RSS</a><a href="#top">回到顶部 ↑</a></footer>
+<dialog aria-label="搜索文章"><form method="dialog"><svg class="search" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="搜索关键词" placeholder="搜索文章、分类和标签" autofocus><button aria-label="关闭搜索">×</button></form><div id="results" aria-live="polite"></div></dialog>
+</body></html>
